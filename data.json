@@ -1,0 +1,14 @@
+{
+  "historia": {
+    "titulo": "El Reino de Eldoria",
+    "descripcion": "Un mundo antiguo donde la magia y la energía espiritual conviven."
+  },
+  "ki": [
+    {"nombre": "Golpe Astral", "descripcion": "Canaliza energía interna en un poderoso ataque."},
+    {"nombre": "Paso del Dragón", "descripcion": "Aumenta la velocidad de movimiento."}
+  ],
+  "mana": [
+    {"nombre": "Bola de Fuego", "descripcion": "Lanza una esfera ardiente."},
+    {"nombre": "Escudo Arcano", "descripcion": "Genera una barrera mágica temporal."}
+  ]
+}
