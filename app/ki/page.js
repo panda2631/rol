@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import Navbar from "../../components/Navbar";
 import SidebarEscuelas from "../../components/ki/SidebarEscuelas";
 import FiltrosHabilidades from "../../components/ki/FiltrosHabilidades";
@@ -10,7 +11,8 @@ import { habilidades } from "../../data/habilidades_ki";
 import { niveles } from "../../data/niveles_habilidades";
 import { pilares } from "../../data/pilares_escuelas";
 
-import { Box, Container, Grid, Typography } from "@mui/material";
+import { Box, Button, Container, Grid, Typography } from "@mui/material";
+import AccountTreeRoundedIcon from "@mui/icons-material/AccountTreeRounded";
 
 export default function KiPage() {
   const [busqueda, setBusqueda] = useState("");
@@ -45,13 +47,40 @@ export default function KiPage() {
         <Navbar />
 
         <Container maxWidth="xl" sx={{ py: 5 }}>
-          <Box sx={{ mb: 4 }}>
-            <Typography variant="h3" component="h1" fontWeight="bold" gutterBottom>
-              Habilidades de Ki
-            </Typography>
-            <Typography color="text.secondary">
-              Explora los pilares, niveles de dominio y técnicas de combate de Crónicas de Aeteria.
-            </Typography>
+          <Box
+            sx={{
+              mb: 4,
+              display: "flex",
+              flexDirection: { xs: "column", md: "row" },
+              justifyContent: "space-between",
+              alignItems: { xs: "flex-start", md: "center" },
+              gap: 2,
+            }}
+          >
+            <Box>
+              <Typography variant="h3" component="h1" fontWeight="bold" gutterBottom>
+                Habilidades de Ki
+              </Typography>
+              <Typography color="text.secondary">
+                Explora los pilares, niveles de dominio y técnicas de combate de Crónicas de Aeteria.
+              </Typography>
+            </Box>
+
+            <Button
+              component={Link}
+              href="/ki/arbol"
+              variant="contained"
+              color="secondary"
+              size="large"
+              startIcon={<AccountTreeRoundedIcon />}
+              sx={{
+                fontWeight: "bold",
+                color: "#0f1117",
+                flexShrink: 0,
+              }}
+            >
+              Ver Árbol de Habilidades
+            </Button>
           </Box>
 
           <FiltrosHabilidades
